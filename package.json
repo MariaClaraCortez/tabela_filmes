@@ -1,0 +1,28 @@
+{
+  "name": "tabela_filmes",
+  "version": "1.0.0",
+  "description": "Catálogo de filmes em HTML",
+  "homepage": "https://github.com/MariaClaraCortez/tabela_filmes#readme",
+  "bugs": {
+    "url": "https://github.com/MariaClaraCortez/tabela_filmes/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MariaClaraCortez/tabela_filmes.git"
+  },
+  "keywords": [
+    "html",
+    "css",
+    "filmes",
+    "catalogo",
+    "html-semântico",
+    "tabelas"
+  ],
+  "license": "ISC",
+  "author": "Maria Clara Cortez Dias",
+  "type": "commonjs",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
