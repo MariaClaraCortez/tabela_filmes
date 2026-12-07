@@ -4,9 +4,9 @@
 .main-content{
     font-family: Arial, Helvetica, sans-serif;
     padding: 20px;
-    background-color: #e09494;
-    border: 1px solid;
+    border: 2px solid lightsteelblue;
     margin-inline: 200px;
+    border-radius: 10px;
 }
 
 .header{
