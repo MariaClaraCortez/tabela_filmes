@@ -1,2 +1,55 @@
 @import url(/css/reset.css);
 @import url(design-system.css);
+
+.main-content{
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px;
+    background-color: #e09494;
+    border: 1px solid;
+    margin-inline: 200px;
+}
+
+.header{
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+.catalogo-filmes{
+    border-collapse: collapse;
+}
+
+.catalogo-filmes__title{
+    border: 1px solid;
+}
+
+.catalogo-filmes__calecalho{
+    border: 1px solid;
+}
+
+.catalogo-filmes td{
+    border: 1px solid;
+}
+
+.catalogo-filmes__img{
+    width: 155px;
+}
+
+.catalogo-filmes__sinopse{
+    width: 310px;
+}
+
+.catalogo-filmes__atores{
+    width: 180px;
+}
+
+.catalogo-filmes__lancamento{
+    width: 145px;
+}
+
+.catalogo-filmes__periodo{
+    width: 165px;
+}
+
+.catalogo-filmes__audio{
+   width: 230px; 
+}
