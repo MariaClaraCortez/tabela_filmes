@@ -22,15 +22,19 @@ iframe{
 }
 
 .catalogo-filmes__title{
-    border: 1px solid;
+    border: 2px solid whitesmoke;
+    background-color: #fffbfb;
 }
 
 .catalogo-filmes__calecalho{
-    border: 1px solid;
+    border: 2px solid lightsteelblue;
+    height: 80px;
+    background-color: lightsteelblue;
 }
 
 .catalogo-filmes td{
-    border: 1px solid;
+    border: 2px solid whitesmoke;
+    text-align: center;
 }
 
 .catalogo-filmes__img{
@@ -56,3 +60,4 @@ iframe{
 .catalogo-filmes__audio{
    width: 230px; 
 }
+
