@@ -2,64 +2,58 @@
 @import url(design-system.css);
 
 .main-content{
-    font-family: Arial, Helvetica, sans-serif;
     padding: 20px;
-    border: 2px solid lightsteelblue;
     margin-inline: 200px;
-    border-radius: 10px;
 }
 
 .header{
-    font-family: Arial, Helvetica, sans-serif;
-}
-
-.main-content__estreia{
-    margin-top: 50px;
-    font-family: Arial, Helvetica, sans-serif;
-    padding: 20px;
-    border: 2px solid lightsteelblue;
-    margin-inline: 200px;
-    border-radius: 10px;
+    background-color: var(--color-header);
+    height: 70px;
 }
 
 .descricao{
     margin-bottom: 25px;
+    text-align: center;
 }
 
 .header h1{
+    font-size: 25px;
+    text-align: center;  
+    
+}
+
+h2{
     font-size: 20px;
+    text-align: center;
 }
 
-img{
-    width: 150px;
-    height: 225px;
-}
-
-iframe{
-    width: 300px;
-    height: 190px;
+.section_filmes, .section__estreia{
+    border: 2px solid var(--color-primary);
     border-radius: 10px;
+    margin-bottom: 50px;
 }
+
 
 .catalogo-filmes, .catalogo-filmes__estreia{
     border-collapse: collapse;
 }
 
 .catalogo-filmes__title{
-    border: 2px solid whitesmoke;
-    background-color: #fffbfb;
+    border: 2px solid var(--color-border-table);
+    background-color: var(--color-title);
 }
 
 .catalogo-filmes__calecalho{
-    border: 2px solid lightsteelblue;
+    border: 2px solid var(--color-primary);
     height: 80px;
-    background-color: lightsteelblue;
+    background-color: var(--color-primary);
 }
 
-.catalogo-filmes td{
-    border: 2px solid whitesmoke;
+.catalogo-filmes td, .catalogo-filmes__estreia td{
+    border: 2px solid var(--color-border-table);
     text-align: center;
 }
+
 
 .catalogo-filmes__img{
     width: 155px;
@@ -82,5 +76,19 @@ iframe{
 }
 
 .catalogo-filmes__audio{
-   width: 230px; 
+    width: 230px; 
+}
+img{
+    width: 150px;
+    height: 225px;
+}
+
+iframe{
+    width: 300px;
+    height: 190px;
+    border-radius: 10px;
+}
+
+audio{
+    width: 200px;
 }
