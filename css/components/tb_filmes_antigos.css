@@ -1,0 +1,58 @@
+.descricao{
+    margin-bottom: 25px;
+}
+
+.header h1{
+    font-size: 20px;
+}
+
+img{
+    width: 150px;
+    height: 225px;
+}
+
+iframe{
+    width: 300px;
+    height: 190px;
+    border-radius: 10px;
+}
+
+.catalogo-filmes{
+    border-collapse: collapse;
+}
+
+.catalogo-filmes__title{
+    border: 1px solid;
+}
+
+.catalogo-filmes__calecalho{
+    border: 1px solid;
+}
+
+.catalogo-filmes td{
+    border: 1px solid;
+}
+
+.catalogo-filmes__img{
+    width: 155px;
+}
+
+.catalogo-filmes__sinopse{
+    width: 310px;
+}
+
+.catalogo-filmes__atores{
+    width: 180px;
+}
+
+.catalogo-filmes__lancamento{
+    width: 145px;
+}
+
+.catalogo-filmes__periodo{
+    width: 165px;
+}
+
+.catalogo-filmes__audio{
+   width: 230px; 
+}
